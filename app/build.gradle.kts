@@ -6,7 +6,9 @@ plugins {
 android {
     namespace = "com.example.MikhaGryazn"
     compileSdk = 36
-
+    buildFeatures {
+        dataBinding = true
+    }
     defaultConfig {
         applicationId = "com.example.MikhaGryazn"
         minSdk = 36
@@ -34,6 +36,7 @@ android {
         jvmTarget = "11"
     }
 }
+
 
 dependencies {
 
